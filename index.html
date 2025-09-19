@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Peluquería Elegante - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <!-- Asegúrate de que 'fresa.gif' y 'logo.jpeg' estén en la misma carpeta raíz que index.html -->
+                    <img src="fresa.gif" alt="Fresa Dorada Decorativa" class="golden-strawberry-decoration">
+                    <img src="logo.jpeg" alt="Logo Tu Peluquería" class="header-logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="equipo.html">Nuestro Equipo</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <div class="burger-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-decoration-overlay"></div>
+            <div class="hero-content">
+                <!-- Asegúrate de que 'hero-logo.png' esté en la misma carpeta raíz que index.html -->
+                <img src="logo.png" alt="Logo Tu Peluquería Elegante" class="hero-logo">
+                <h1>¡Transformamos tu estilo, realzamos tu belleza!</h1>
+                <p>Expertos en corte, coloración y tratamientos capilares para un look único.</p>
+                <a href="servicios.html" class="btn">Ver Servicios</a>
+            </div>
+        </section>
+
+        <!-- NUEVA SECCIÓN DE VIDEO DE YOUTUBE -->
+        <section id="video-presentacion" class="section-padded bg-light">
+            <div class="container">
+                <h2 class="animate-on-scroll">Presentación de la Peluquería</h2>
+                <div class="video-responsive animate-on-scroll">
+                    <!-- El link del video de YouTube ha sido insertado aquí -->
+                    <iframe src="https://www.youtube.com/embed/9TczL8fJi-0?si=Lwj-bN06Bz9Rqv49" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        <!-- FIN NUEVA SECCIÓN DE VIDEO DE YOUTUBE -->
+
+        <section id="quienes-somos" class="section-padded">
+            <div class="container">
+                <h2>¿Quiénes Somos?</h2>
+                <div class="grid-2-cols">
+                    <div class="animate-on-scroll" style="animation-delay: 0.1s;">
+                        <!-- Asegúrate de que 'salon-peluqueria.jpg' esté en la misma carpeta raíz -->
+                        <img src="salon-peluqueria.jpg" alt="Salón de Peluquería">
+                    </div>
+                    <div>
+                        <p class="animate-on-scroll" style="animation-delay: 0.2s;">En Tu Peluquería Elegante, combinamos la pasión por la belleza con la experiencia profesional para ofrecerte un servicio inigualable. Somos un equipo de estilistas dedicados a realzar tu personalidad y estilo a través de cortes innovadores, colores vibrantes y tratamientos capilares de vanguardia.</p>
+                        <p class="animate-on-scroll" style="animation-delay: 0.3s;">Creemos que cada cabello es un lienzo y cada cliente, una obra de arte. Utilizamos solo productos de la más alta calidad y las técnicas más avanzadas para asegurar resultados espectaculares y duraderos. Ven y experimenta un ambiente de lujo y relajación, donde tu bienestar y belleza son nuestra máxima prioridad.</p>
+                        <a href="equipo.html" class="btn animate-on-scroll" style="animation-delay: 0.4s;">Conoce a Nuestro Equipo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios-destacados" class="section-padded" style="background-color: var(--medium-gray); color: var(--text-color-light);">
+            <div class="container">
+                <h2 style="color: var(--secondary-color);">Nuestros Servicios Destacados</h2>
+                <div class="services-grid">
+                    <div class="service-item animate-on-scroll" style="animation-delay: 0.1s;">
+                        <i class="fas fa-cut"></i>
+                        <h3>Corte y Peinado</h3>
+                        <p>Diseños personalizados que realzan tu belleza natural.</p>
+                    </div>
+                    <div class="service-item animate-on-scroll" style="animation-delay: 0.2s;">
+                        <i class="fas fa-palette"></i>
+                        <h3>Coloración</h3>
+                        <p>Expertos en técnicas de color para un resultado vibrante y duradero.</p>
+                    </div>
+                    <div class="service-item animate-on-scroll" style="animation-delay: 0.3s;">
+                        <i class="fas fa-spa"></i>
+                        <h3>Tratamientos Capilares</h3>
+                        <p>Nutrición y reparación profunda para un cabello sano y brillante.</p>
+                    </div>
+                    <div class="service-item animate-on-scroll" style="animation-delay: 0.4s;">
+                        <i class="fas fa-brush"></i>
+                        <h3>Maquillaje Profesional</h3>
+                        <p>Realzamos tus facciones para cualquier ocasión especial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Asegúrate de reemplazar TUNUMERODEWHATSAPP con tu número real -->
+        <a href="https://wa.me/TUNUMERODEWHATSAPP?text=Hola!%20Quisiera%20agendar%20una%20cita%20en%20la%20peluquería." class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i> <span>Agendar Cita</span>
+        </a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Tu Peluquería. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
